@@ -1,0 +1,20 @@
+2025-12-25T22:53:58.573993300 [TC02] HTML Alert: YES
+2025-12-25T22:53:58.575001900 [TC02] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:54:02.854983200 [TC01] HTML Alert: YES
+2025-12-25T22:54:02.855986500 [TC01] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:54:08.611950100 [TC03] HTML Alert: YES
+2025-12-25T22:54:08.612958100 [TC03] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:54:14.285001400 [TC05] HTML Alert: YES
+2025-12-25T22:54:14.285001400 [TC05] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:54:20.214002400 [TC04] HTML Alert: YES
+2025-12-25T22:54:20.215005100 [TC04] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:59:14.901864 [TC02] HTML Alert: YES
+2025-12-25T22:59:14.902864 [TC02] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:59:20.329929900 [TC01] HTML Alert: YES
+2025-12-25T22:59:20.329929900 [TC01] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:59:26.853347100 [TC03] HTML Alert: YES
+2025-12-25T22:59:26.853347100 [TC03] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:59:33.578107700 [TC05] HTML Alert: YES
+2025-12-25T22:59:33.579102200 [TC05] Alert text: Success: You have added MacBook to your shopping cart!
+2025-12-25T22:59:40.206238500 [TC04] HTML Alert: YES
+2025-12-25T22:59:40.207236900 [TC04] Alert text: Success: You have added MacBook to your shopping cart!

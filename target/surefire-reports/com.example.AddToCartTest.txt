@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: com.example.AddToCartTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 30.701 s <<< FAILURE! - in com.example.AddToCartTest
+TC02_NotLogin_ValidQuantity(com.example.AddToCartTest)  Time elapsed: 7.924 s  <<< FAILURE!
+java.lang.AssertionError: Expected login alert
+	at com.example.AddToCartTest.TC02_NotLogin_ValidQuantity(AddToCartTest.java:91)
+
+TC01_NotLogin_InvalidQuantity(com.example.AddToCartTest)  Time elapsed: 4.626 s  <<< FAILURE!
+java.lang.AssertionError: Expected login alert
+	at com.example.AddToCartTest.TC01_NotLogin_InvalidQuantity(AddToCartTest.java:83)
+
+TC05_Login_InvalidQuantity(com.example.AddToCartTest)  Time elapsed: 6.547 s  <<< FAILURE!
+java.lang.AssertionError: Expected quantity error
+	at com.example.AddToCartTest.TC05_Login_InvalidQuantity(AddToCartTest.java:100)
+
+TC07_Login_QuantityExceedStock(com.example.AddToCartTest)  Time elapsed: 5.944 s  <<< FAILURE!
+java.lang.AssertionError: Expected stock error
+	at com.example.AddToCartTest.TC07_Login_QuantityExceedStock(AddToCartTest.java:109)
+

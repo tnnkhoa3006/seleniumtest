@@ -1,0 +1,100 @@
+# Created at 2025-12-25T23:09:25.662
+TestSet has not finished before stream error has appeared >> initializing exit by non-null configuration: DEFAULT
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:215)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:390)
+	at org.apache.maven.surefire.booter.MasterProcessCommand.decode(MasterProcessCommand.java:115)
+	at org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:391)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+
+# Created at 2025-12-25T23:09:26.033
+Unexpected IOException with stream: Dec 25, 2025 11:09:26 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 143
+
+
+# Created at 2025-12-25T23:09:26.036
+Unexpected IOException with stream: Dec 25, 2025 11:09:26 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 143.0.7499.170. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-12-25T23:09:30.568
+Unexpected IOException: 8,1,com.example.AddToCartTest,TC02_NotLogin_ValidQuantity(com.example.AddToCartTest),null,Expected login alert,null,Expected login alert,AddToCartTest.TC02_NotLogin_ValidQuantity:91 Expected login alert,java.lang.AssertionError: Expected login alert\000A\0009at com.example.AddToCartTest.TC02_NotLogin_ValidQuantity(AddToCartTest.java:91)\000A
+
+
+# Created at 2025-12-25T23:09:30.570
+Unexpected IOException: 5,1,com.example.AddToCartTest,TC01_NotLogin_InvalidQuantity(com.example.AddToCartTest),null,null,null
+
+
+# Created at 2025-12-25T23:09:31.679
+Unexpected IOException with stream: Dec 25, 2025 11:09:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 143
+
+
+# Created at 2025-12-25T23:09:31.682
+Unexpected IOException with stream: Dec 25, 2025 11:09:31 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 143.0.7499.170. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-12-25T23:09:42.794
+Unexpected IOException: 7,1,com.example.AddToCartTest,TC01_NotLogin_InvalidQuantity(com.example.AddToCartTest),null,Expected condition failed: waiting for visibility of element located by By.name: search (tried for 10 second(s) with 500 milliseconds interval),null,Expected condition failed: waiting for visibility of element located by By.name: search (tried for 10 second(s) with 500 milliseconds interval),AddToCartTest.TC01_NotLogin_InvalidQuantity:81->openMacBook:60 \00BB Timeout Expec...,org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: search (tried for 10 second(s) with 500 milliseconds interval)\000A\0009at com.example.AddToCartTest.openMacBook(AddToCartTest.java:60)\000A\0009at com.example.AddToCartTest.TC01_NotLogin_InvalidQuantity(AddToCartTest.java:81)\000ACaused by: org.openqa.selenium.NoSuchWindowException: \000Ano such window: target window already closed\000Afrom unknown error: web view not found\000A  (Session info: chrome=143.0.7499.170)\000ABuild info: version: '4.20.0'\002C revision: '866c76ca80'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [37a6b1e7dfa0b03df581d1e10368f6ca\002C findElement {value=search\002C using=name}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 143.0.7499.170\002C chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62...\002C userDataDir: C:\005CUsers\005Ckhoat\005CAppData\005CLoca...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61892}\002C goog:processID: 17676\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61892/devtoo...\002C se:cdpVersion: 143.0.7499.170\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: 37a6b1e7dfa0b03df581d1e10368f6ca\000A\0009at com.example.AddToCartTest.openMacBook(AddToCartTest.java:60)\000A\0009at com.example.AddToCartTest.TC01_NotLogin_InvalidQuantity(AddToCartTest.java:81)\000A
+
+
+# Created at 2025-12-25T23:09:42.795
+Unexpected IOException: 5,1,com.example.AddToCartTest,TC05_Login_InvalidQuantity(com.example.AddToCartTest),null,null,null
+
+
+# Created at 2025-12-25T23:09:44.778
+Unexpected IOException with stream: Dec 25, 2025 11:09:44 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 143
+
+
+# Created at 2025-12-25T23:09:44.784
+Unexpected IOException with stream: Dec 25, 2025 11:09:44 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 143.0.7499.170. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-12-25T23:09:55.992
+Unexpected IOException: 7,1,com.example.AddToCartTest,TC05_Login_InvalidQuantity(com.example.AddToCartTest),null,Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='My Account'] (tried for 10 second(s) with 500 milliseconds interval),null,Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='My Account'] (tried for 10 second(s) with 500 milliseconds interval),AddToCartTest.TC05_Login_InvalidQuantity:97->login:50 \00BB Timeout Expected condi...,org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='My Account'] (tried for 10 second(s) with 500 milliseconds interval)\000A\0009at com.example.AddToCartTest.login(AddToCartTest.java:50)\000A\0009at com.example.AddToCartTest.TC05_Login_InvalidQuantity(AddToCartTest.java:97)\000ACaused by: org.openqa.selenium.NoSuchWindowException: \000Ano such window: target window already closed\000Afrom unknown error: web view not found\000A  (Session info: chrome=143.0.7499.170)\000ABuild info: version: '4.20.0'\002C revision: '866c76ca80'\000ASystem info: os.name: 'Windows 10'\002C os.arch: 'amd64'\002C os.version: '10.0'\002C java.version: '25.0.1'\000ADriver info: org.openqa.selenium.chrome.ChromeDriver\000ACommand: [b2a0c5d60ca0a462b8641559317b11c4\002C findElement {value=//span[normalize-space()='My Account']\002C using=xpath}]\000ACapabilities {acceptInsecureCerts: false\002C browserName: chrome\002C browserVersion: 143.0.7499.170\002C chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62...\002C userDataDir: C:\005CUsers\005Ckhoat\005CAppData\005CLoca...}\002C fedcm:accounts: true\002C goog:chromeOptions: {debuggerAddress: localhost:61921}\002C goog:processID: 17144\002C networkConnectionEnabled: false\002C pageLoadStrategy: normal\002C platformName: windows\002C proxy: Proxy()\002C se:cdp: ws://localhost:61921/devtoo...\002C se:cdpVersion: 143.0.7499.170\002C setWindowRect: true\002C strictFileInteractability: false\002C timeouts: {implicit: 0\002C pageLoad: 300000\002C script: 30000}\002C unhandledPromptBehavior: dismiss and notify\002C webauthn:extension:credBlob: true\002C webauthn:extension:largeBlob: true\002C webauthn:extension:minPinLength: true\002C webauthn:extension:prf: true\002C webauthn:virtualAuthenticators: true}\000ASession ID: b2a0c5d60ca0a462b8641559317b11c4\000A\0009at com.example.AddToCartTest.login(AddToCartTest.java:50)\000A\0009at com.example.AddToCartTest.TC05_Login_InvalidQuantity(AddToCartTest.java:97)\000A
+
+
+# Created at 2025-12-25T23:09:55.994
+Unexpected IOException: 5,1,com.example.AddToCartTest,TC07_Login_QuantityExceedStock(com.example.AddToCartTest),null,null,null
+
+
+# Created at 2025-12-25T23:09:57.530
+Unexpected IOException with stream: Dec 25, 2025 11:09:57 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 143
+
+
+# Created at 2025-12-25T23:09:57.534
+Unexpected IOException with stream: Dec 25, 2025 11:09:57 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 143.0.7499.170. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-12-25T23:10:05.501
+Unexpected IOException: 8,1,com.example.AddToCartTest,TC07_Login_QuantityExceedStock(com.example.AddToCartTest),null,Expected stock error,null,Expected stock error,AddToCartTest.TC07_Login_QuantityExceedStock:109 Expected stock error,java.lang.AssertionError: Expected stock error\000A\0009at com.example.AddToCartTest.TC07_Login_QuantityExceedStock(AddToCartTest.java:109)\000A
+
+
+# Created at 2025-12-25T23:10:05.505
+Unexpected IOException: 5,1,com.example.AddToCartTest,TC08_Login_ValidQuantity(com.example.AddToCartTest),null,null,null
+
+
+# Created at 2025-12-25T23:10:07.858
+Unexpected IOException with stream: Dec 25, 2025 11:10:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 143
+
+
+# Created at 2025-12-25T23:10:07.861
+Unexpected IOException with stream: Dec 25, 2025 11:10:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 143.0.7499.170. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.20.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+
+
+# Created at 2025-12-25T23:10:14.983
+Unexpected IOException: 6,1,com.example.AddToCartTest,TC08_Login_ValidQuantity(com.example.AddToCartTest),null,null,null
+
+
+# Created at 2025-12-25T23:10:14.984
+Unexpected IOException: 2,1,org.apache.maven.surefire.junit4.JUnit4Provider,com.example.AddToCartTest,null,null,null
+
+
